@@ -8,6 +8,25 @@ against `~/Panim/Panim-site/`, which is the model this rebuild follows.
 
 ---
 
+## Status, Nov 27, 2026 (checked against index.html)
+
+| Item | Verdict | Evidence |
+|---|---|---|
+| A1 Piano bed under Spanish | OPEN | Spanish still streams one Dropbox mp3 (`NARR_URLS.es`, index.html:3808) |
+| A2 Cut Spanish into acts | OPEN | `audio/` holds act01-09.m4a for English only; same Dropbox dependency |
+| A3 Spanish cues and marks | SHIPPED | `audio/cues_es.json`, referenced in index.html |
+| A4 Spanish gaps | PARTLY | Welcome card rows (`OB_TEXT`, :2775) and end card (`DONE_TEXT`, :3638) follow the language; share strings not re-checked |
+| B1 Search | SHIPPED | `#search-overlay`, `#search-count` (:2951) |
+| B2 Per-chapter URLs | PARTLY | `?t=SECONDS` shipped (:4503); full split deliberately not done |
+| B3 Site files | SHIPPED | `robots.txt`, `sitemap.xml`, `404.html`, `accessibility.html` all in the repo |
+| B4 OG image | SHIPPED | own-domain `og:image` (:93), canonical (:103) |
+| B5 Focus mode | SHIPPED | `#focus-mode` in index.html |
+| B6 Accessibility | SHIPPED | skip link (:967), `#ap-live` (:971), `aria-valuetext` (:3616, :4228) |
+| B7 Seekbar | SHIPPED | buffered range present; drag complaint ruled out Sept 1 |
+| B8 Sleep timer end of act | SHIPPED | `#sleep-act` (:2880); English only by design |
+| B9 Per-act completion | SHIPPED | `DONE_TEXT` toast and spoken line (:3638) |
+
+
 ## Shipped this round — do not redo
 
 | What | Where |

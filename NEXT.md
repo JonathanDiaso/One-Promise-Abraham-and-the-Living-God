@@ -12,4 +12,9 @@ The book is live as one web page, in English and Spanish, with click-to-play nar
 
 ## What Claude builds next
 
-The ranked list is `docs/NEXT-ROUND.md` ("If you only do three" first). It was written Sept 1 and some of it has shipped since (search and focus mode are live), so the next session checks each item against the live page before building.
+Checked Nov 27 against the page (`docs/NEXT-ROUND.md`, "Status, Nov 27"). Only the Spanish audio is open, ranked:
+
+1. A1: bake the piano bed into the Spanish narration (needs the 282 MB Dropbox file).
+2. A2: cut Spanish into acts so it works offline and leaves Dropbox.
+3. A4: confirm the Spanish share strings.
+4. B2: full per-chapter pages, only if the page is ever split from one file.
