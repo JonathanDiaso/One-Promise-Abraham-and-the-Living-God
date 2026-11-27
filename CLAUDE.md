@@ -1,5 +1,7 @@
 # One Promise: Abraham, the Living God, and the Story That Never Ended
 
+limit: 30 lines.
+
 Jonathan's book as one web page. Live: https://jonathandiaso.github.io/One-Promise-Abraham-and-the-Living-God/ Repo is **public**.
 
 Cross-project rules: `~/Brain/Playbook.md` (loaded in every session). This project's brain page: `~/Brain/Projects/One-Promise.md`. Working files (subtitles, scripts, assets): `~/Projects/Abraham`; its `WHERE-EVERYTHING-IS.md` is the map.
