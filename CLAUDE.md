@@ -12,6 +12,13 @@ Cross-project rules: `~/Brain/Playbook.md` (loaded in every session). This proje
 - `sw.js` caches the site; bump its version when assets change.
 - `*.bak` files are earlier versions. Keep them.
 
+## What he loves (protected)
+
+Never removed, swapped or made smaller without his yes. Every helper brief carries this list (brief-exists checks).
+
+- The book's wording in `index.html`: never changed without his yes.
+- (Add each look or line he loves here the day he says it.)
+
 ## Hard rules
 
 - Never change the book's wording without his yes. Archive, never delete.
