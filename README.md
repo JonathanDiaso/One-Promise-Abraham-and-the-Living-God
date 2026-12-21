@@ -1,6 +1,6 @@
 # One Promise — Abraham, the Living God, and the Story That Never Ended
 
-**Live site:** https://jonathandiaso.github.io/One-Promise-Abraham-and-the-Living-God/
+**Live site:** https://onepromise.soarwebstudio.com/
 
 The whole book — text, styles, audio player, search, focus mode — is one file:
 [`index.html`](index.html). Edit that file, push, and the live site changes.

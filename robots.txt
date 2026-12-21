@@ -4,4 +4,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jonathandiaso.github.io/One-Promise-Abraham-and-the-Living-God/sitemap.xml
+Sitemap: https://onepromise.soarwebstudio.com/sitemap.xml
